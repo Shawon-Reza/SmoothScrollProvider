@@ -1,4 +1,4 @@
-# 🚀 Smooth Scrolling in Next.js using Lenis (TypeScript + TSX)
+# Smooth Scrolling in Next.js using Lenis (TypeScript)
 
 ## 📌 Concept
 
@@ -8,7 +8,7 @@ Instead of default browser scrolling, Lenis creates a **frame-based scroll anima
 
 ---
 
-## 🧠 Core Working Principle
+##  Core Working Principle
 
 ```txt
 User Scroll Input
@@ -21,6 +21,8 @@ lenis.raf(time)
         ↓
 Smooth Scroll 
 ```
+# Step by step process
+
 ## 1. Install Lenis
 npm install lenis
 
